@@ -46,6 +46,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update existing test cases [(#326)](https://github.com/OpenEnergyPlatform/oemetadata/pull/326)
 - Update semantics of isAbout using RDF reification [(#329)](https://github.com/OpenEnergyPlatform/oemetadata/pull/329)
 - Update, improve and sort `context.json` [(#330)](https://github.com/OpenEnergyPlatform/oemetadata/pull/330)
+- Rename `@id` and `id` to `iri` [(#330)](https://github.com/OpenEnergyPlatform/oemetadata/pull/330)
 
 ### Removed
 
