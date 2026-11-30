@@ -42,7 +42,7 @@
         "null"
       ],
       "examples": [
-        "https://openenergyplatform.org/database/tables/oemetadata_table_template"
+        "https://openenergyplatform.org/database/datasets/test"
       ],
       "badge": "Bronze",
       "title": "Dataset Name"
@@ -992,7 +992,7 @@
               "null"
             ],
             "examples": [
-              "example.csv"
+              "https://openenergyplatform.org/database/tables/oemetadata_table_template"
             ],
             "badge": "Bronze",
             "title": "Dataset Path",
@@ -1005,7 +1005,7 @@
               "null"
             ],
             "examples": [
-              "oemetadata_table_example"
+              "oemetadata_table_template"
             ],
             "badge": "Iron",
             "title": "Name"
@@ -1017,7 +1017,7 @@
               "null"
             ],
             "examples": [
-              "OEMetadata Table Example"
+              "OEMetadata Table Template"
             ],
             "badge": "Silver",
             "title": "Title"

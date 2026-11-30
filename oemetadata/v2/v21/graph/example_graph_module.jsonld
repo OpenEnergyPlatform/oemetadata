@@ -23,10 +23,7 @@
       "@id": "databus:artifact",
       "@type": "@id"
     },
-    "path": {
-      "@id": "dcat:accessURL",
-      "@type": "@id"
-    },
+    "path": "@id",
     "name": {
       "@id": "rdfs:label",
       "@type": "xsd:string"
@@ -337,10 +334,6 @@
         "databusId": {
           "@id": "databus:artifact",
           "@type": "@id"
-        },
-        "path": {
-          "@id": "dct:identifier",
-          "@type": "xsd:string"
         },
         "name": {
           "@id": "rdfs:label",
@@ -726,7 +719,7 @@
     }
   },
   "databusId": "https://databus.openenergyplatform.org/oeplatform/supply/wri_global_power_plant_database",
-  "path": "https://openenergyplatform.org/database/tables/oemetadata_table_template",
+  "path": "https://openenergyplatform.org/database/datasets/test",
   "name": "oep_oemetadata",
   "title": "OEP OEMetadata Dataset",
   "description": "A dataset for the OEMetadata examples.",
@@ -869,9 +862,9 @@
   "resources": [
     {
       "databusId": "https://databus.openenergyplatform.org/oeplatform/supply/wri_global_power_plant_database/2022-11-07/wri_global_power_plant_database_variant=data.csv",
-      "path": "example.csv",
-      "name": "oemetadata_table_example",
-      "title": "OEMetadata Table Example",
+      "path": "https://openenergyplatform.org/database/tables/oemetadata_table_template",
+      "name": "oemetadata_table_template",
+      "title": "OEMetadata Table Template",
       "description": "Example metadata and table used to illustrate the OEMetadata structure and features.",
       "publicationDate": "2024-10-15",
       "topics": [

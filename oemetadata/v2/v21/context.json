@@ -23,10 +23,7 @@
       "@id": "databus:artifact",
       "@type": "@id"
     },
-    "path": {
-      "@id": "dcat:accessURL",
-      "@type": "@id"
-    },
+    "path": "@id",
     "name": {
       "@id": "rdfs:label",
       "@type": "xsd:string"
@@ -337,10 +334,6 @@
         "databusId": {
           "@id": "databus:artifact",
           "@type": "@id"
-        },
-        "path": {
-          "@id": "dct:identifier",
-          "@type": "xsd:string"
         },
         "name": {
           "@id": "rdfs:label",

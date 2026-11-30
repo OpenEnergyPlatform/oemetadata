@@ -21,6 +21,211 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     dct:title "Creative Commons Zero v1.0 Universal"^^xsd:string ;
 .
 
+<https://openenergyplatform.org/database/datasets/test>
+    rdfs:label "oep_oemetadata"^^xsd:string ;
+    dct:contributor (
+
+        [
+            obo:RO_0000087 "Creator"^^xsd:string ;
+            dct:modified "2026-04-09"^^xsd:date ;
+            dct:title "Ludwig Hülk"^^xsd:string ;
+            dct:type "dataset"^^xsd:string ;
+            sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
+            rdfs:comment "Date of dataset creation"^^xsd:string ;
+            dcat:accessURL <https://github.com/Ludee> ;
+        ]
+
+        [
+            obo:RO_0000087 "DataCollector"^^xsd:string ;
+            dct:modified "2024-11-19"^^xsd:date ;
+            dct:title "Ludwig Hülk"^^xsd:string ;
+            dct:type "data"^^xsd:string ;
+            sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
+            rdfs:comment "Date of data creation"^^xsd:string ;
+            dcat:accessURL <https://github.com/Ludee> ;
+        ]
+
+        [
+            obo:RO_0000087 "DataCurator"^^xsd:string ;
+            dct:modified "2024-11-30"^^xsd:date ;
+            dct:title "Ludwig Hülk"^^xsd:string ;
+            dct:type "metadata"^^xsd:string ;
+            sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
+            rdfs:comment "Date of metadata creation"^^xsd:string ;
+            dcat:accessURL <https://github.com/Ludee> ;
+        ]
+    ) ;
+    dct:date "2020-01-01"^^xsd:date ;
+    dct:description "A dataset for the OEMetadata examples."^^xsd:string ;
+    dct:language
+        "de-DE"^^xsd:string ,
+        "en-GB"^^xsd:string ;
+    dct:license
+        [
+            rdfs:label "ODbL-1.0"^^xsd:string ;
+            dct:rights "https://github.com/OpenEnergyPlatform/oemetadata/blob/production/LICENSE.txt"^^xsd:string ;
+            dct:rightsHolder "© Reiner Lemoine Institut"^^xsd:string ;
+            dct:title "Open Data Commons Open Database License 1.0"^^xsd:string ;
+            rdfs:comment "You are free to share and change, but you must attribute, and share derivations under the same license. See https://tldrlegal.com/license/odc-open-database-license-(odbl) for further information."^^xsd:string ;
+            dcat:accessURL <https://opendatacommons.org/licenses/odbl/1-0/index.html> ;
+        ] ;
+    dct:spatial
+        [
+            rdfs:label "European Union"^^xsd:string ;
+            sc:sameAs <http://www.wikidata.org/entity/Q458> ;
+        ] ;
+    dct:subject
+        [
+            rdfs:label "energy"^^xsd:string ;
+            sc:sameAs oeo:OEO_00000150 ;
+        ] ;
+    dct:title "OEP OEMetadata Dataset"^^xsd:string ;
+    sc:image "https://openenergyplatform.org/static/img/about/OpenEnergyFamily_GroupPhoto2.png"^^xsd:anyURI ;
+    sc:review <https://openenergyplatform.org/database/> ;
+    dcat:dataset <https://openenergyplatform.org/database/tables/oemetadata_table_template> ;
+    dcat:keyword
+        "NFDI4Energy"^^xsd:string ,
+        "ODbL-1.0"^^xsd:string ,
+        "example"^^xsd:string ;
+    dcat:version "0.1.0"^^xsd:string ;
+    prov:wasGeneratedBy
+        [
+            dct:publisher "Open Energy Platform (OEP)"^^xsd:string ;
+            dct:title "NFDI4Energy"^^xsd:string ;
+            sc:codeRepository <https://github.com/NFDI4Energy> ;
+            sc:email "contact@example.com"^^xsd:string ;
+            sc:funder "Deutsche Forschungsgemeinschaft (DFG)"^^xsd:string ;
+            sc:funding "501865131"^^xsd:string ;
+            sc:logo <https://upload.wikimedia.org/wikipedia/commons/8/86/DFG-logo-blau.svg> ;
+            rdfs:seeAlso <https://nfdi4energy.uol.de/sites/about_us/> ;
+            foaf:homepage <https://nfdi4energy.uol.de/> ;
+            foaf:logo <https://github.com/OpenEnergyPlatform/organisation/blob/production/logo/OpenEnergyFamily_Logo_OpenEnergyPlatform.svg> ;
+        ] ;
+    prov:wasInfluencedBy
+        [
+            sc:applicationCategory "Library"^^xsd:string ;
+            sc:name "open-mastr"^^xsd:string ;
+            sc:programmingLanguage "Python"^^xsd:string ;
+            sc:softwareVersion "0.17.1"^^xsd:string ;
+            sc:url <https://github.com/OpenEnergyPlatform/open-MaStR> ;
+            rdfs:comment "Example data transformation software."^^xsd:string ;
+        ] ;
+    databus:artifact <https://databus.openenergyplatform.org/oeplatform/supply/wri_global_power_plant_database> ;
+.
+
+<https://openenergyplatform.org/database/tables/oemetadata_table_template>
+    rdfs:label "oemetadata_table_template"^^xsd:string ;
+    dct:dateSubmitted "2024-10-11"^^xsd:date ;
+    dct:description "Example metadata and table used to illustrate the OEMetadata structure and features."^^xsd:string ;
+    dct:format "csv"^^xsd:string ;
+    dct:issued "2024-10-15"^^xsd:date ;
+    dct:license
+        [
+            rdfs:label "ODbL-1.0"^^xsd:string ;
+            dct:rights "https://github.com/OpenEnergyPlatform/oemetadata/blob/production/LICENSE.txt"^^xsd:string ;
+            dct:rightsHolder "© Reiner Lemoine Institut"^^xsd:string ;
+            dct:title "Open Data Commons Open Database License 1.0"^^xsd:string ;
+            rdfs:comment "You are free to share and change, but you must attribute, and share derivations under the same license. See https://tldrlegal.com/license/odc-open-database-license-(odbl) for further information."^^xsd:string ;
+            dcat:accessURL <https://opendatacommons.org/licenses/odbl/1-0/index.html> ;
+        ] ;
+    dct:source
+        [
+            dct:description "A Report of the Intergovernmental Panel on Climate Change."^^xsd:string ;
+            dct:license
+                [
+                    rdfs:label "CC-BY-4.0"^^xsd:string ;
+                    dct:rights "https://www.ipcc.ch/copyright/"^^xsd:string ;
+                    dct:rightsHolder "© Intergovernmental Panel on Climate Change 2023"^^xsd:string ;
+                    dct:title "Creative Commons Attribution 4.0 International"^^xsd:string ;
+                    rdfs:comment "You are free to share and change, but you must attribute. See https://www.tldrlegal.com/license/creative-commons-attribution-4-0-international-cc-by-4 for further information."^^xsd:string ;
+                    dcat:accessURL <https://creativecommons.org/licenses/by/4.0/legalcode> ;
+                ] ;
+            dct:title "IPCC Sixth Assessment Report (AR6) - Climate Change 2023 - Synthesis Report"^^xsd:string ;
+            fabio:hasPublicationYear "2023"^^xsd:gYear ;
+            sc:author
+                "Hoesung Lee"^^xsd:string ,
+                "José Romero"^^xsd:string ,
+                "The Core Writing Team"^^xsd:string ;
+            dcat:accessURL "https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_FullVolume.pdf"^^xsd:anyURI ;
+        ] ;
+    dct:spatial
+        [
+            rdfs:label "Berlin"^^xsd:string ;
+            dct:conformsTo EPSG:4326 ;
+            sc:sameAs <http://www.wikidata.org/entity/Q64> ;
+            dcat:bbox (
+                13.08825
+                52.33859
+                13.76104
+                52.6754
+            ) ;
+            dcat:spatialResolutionInMeters 100.0 ;
+            oeo:OEO_00040010 "m"^^xsd:string ;
+        ] ;
+    dct:subject
+        [
+            rdfs:label "energy"^^xsd:string ;
+            sc:sameAs oeo:OEO_00000150 ;
+        ] ;
+    dct:temporal
+        [
+            dbo:endDateTime "2020-01-01T23:59:30+01:00"^^xsd:dateTime ;
+            dbo:startDateTime "2020-01-01T00:00:00+01:00"^^xsd:dateTime ;
+            dct:date "2020-01-01"^^xsd:date ;
+            dct:format "left"^^xsd:string ;
+            dcat:temporalResolution 15.0 ;
+            oeo:OEO_00040010 "min"^^xsd:string ;
+            oeo:OEO_00140068 "current"^^xsd:string ;
+        ] ;
+    dct:title "OEMetadata Table Template"^^xsd:string ;
+    dct:type "table"^^xsd:string ;
+    fabio:hasEmbargoDate "2025-01-01"^^xsd:date ;
+    sc:location
+        [
+            sc:address "Rudower Chaussee 12, 12489 Berlin"^^xsd:string ;
+            sc:latitude 52.432822 ;
+            sc:longitude 13.5351004 ;
+            sc:sameAs <http://www.wikidata.org/entity/Q77077223> ;
+        ] ;
+    sc:review <https://openenergyplatform.org/database/> ;
+    csvw:decimalChar "."^^xsd:string ;
+    csvw:delimiter ";"^^xsd:string ;
+    csvw:encoding "UTF-8"^^xsd:string ;
+    csvw:tableSchema
+        [
+            csvw:column (
+                _:cb1ac3a701e375e7ed4962917242083aeeab9b82b2666615991b89b89c26ab3257c
+                _:cb172ba2b5cff7ad69ef7e38ecc2e42b5d8e06f5b0c2bc8dfe7c7c8fae587fbd5dd
+                _:cb1f7a3d114f18cb3138ecf2f02a10128290e9511e2197cfe80fb16c17acc15dbf4
+                _:cb14608078563e69e181c26d1a85d63a416103f6d93bbab096aee1e7071a559e8c7
+                _:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6
+                _:cb2b3552ddfd8a89db322a5a3f772b8ed5ceb2cbd68feed509edfb6bca78acda86b
+                _:cb193fcdfe98f4fc0d5120aea1622c722dcf5f7b6ddfff09c37766f39c39a39c599
+                _:cb161a13517c575ab51ba93f62e64501addde400dc3327b0e2d98508a1e4394d756
+            ) ;
+            csvw:foreignKey
+                [
+                    csvw:column (
+                        "version"^^xsd:string
+                    ) ;
+                    csvw:reference
+                        [
+                            csvw:column (
+                                "version"^^xsd:string
+                            ) ;
+                            csvw:resource "example_version.csv"^^xsd:string ;
+                        ] ;
+                ] ;
+            csvw:primaryKey "id"^^xsd:string ;
+        ] ;
+    dcat:keyword
+        "NFDI4Energy"^^xsd:string ,
+        "ODbL-1.0"^^xsd:string ,
+        "example"^^xsd:string ;
+    foaf:topic "model_draft"^^xsd:string ;
+    databus:artifact <https://databus.openenergyplatform.org/oeplatform/supply/wri_global_power_plant_database/2022-11-07/wri_global_power_plant_database_variant=data.csv> ;
+.
+
 oeo:OEO_00000308
     rdfs:label "offshore wind farm"^^xsd:string ;
     rdf:predicate skos:exactMatch ;
@@ -41,6 +246,11 @@ oeo:OEO_00010424
 
 <https://openenergyplatform.org/database/>
     sc:ratingValue "Platinum"^^xsd:string ;
+.
+
+[]    dct:conformsTo <https://github.com/OpenEnergyPlatform/oemetadata/releases/tag/v2.1.0> ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0> ;
+    foaf:primaryTopic <https://openenergyplatform.org/database/datasets/test> ;
 .
 
 []    rdf:object obo:IAO_0000129 ;
@@ -89,216 +299,6 @@ oeo:OEO_00010424
     rdf:predicate skos:exactMatch ;
     rdf:subject _:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6 ;
     sssom:object_label "nameplate capacity"^^xsd:string ;
-.
-
-[]    dct:conformsTo <https://github.com/OpenEnergyPlatform/oemetadata/releases/tag/v2.1.0> ;
-    dct:license <https://creativecommons.org/publicdomain/zero/1.0> ;
-    foaf:primaryTopic
-        [
-            rdfs:label "oep_oemetadata"^^xsd:string ;
-            dct:contributor (
-
-                [
-                    obo:RO_0000087 "Creator"^^xsd:string ;
-                    dct:modified "2026-04-09"^^xsd:date ;
-                    dct:title "Ludwig Hülk"^^xsd:string ;
-                    dct:type "dataset"^^xsd:string ;
-                    sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
-                    rdfs:comment "Date of dataset creation"^^xsd:string ;
-                    dcat:accessURL <https://github.com/Ludee> ;
-                ]
-
-                [
-                    obo:RO_0000087 "DataCollector"^^xsd:string ;
-                    dct:modified "2024-11-19"^^xsd:date ;
-                    dct:title "Ludwig Hülk"^^xsd:string ;
-                    dct:type "data"^^xsd:string ;
-                    sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
-                    rdfs:comment "Date of data creation"^^xsd:string ;
-                    dcat:accessURL <https://github.com/Ludee> ;
-                ]
-
-                [
-                    obo:RO_0000087 "DataCurator"^^xsd:string ;
-                    dct:modified "2024-11-30"^^xsd:date ;
-                    dct:title "Ludwig Hülk"^^xsd:string ;
-                    dct:type "metadata"^^xsd:string ;
-                    sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
-                    rdfs:comment "Date of metadata creation"^^xsd:string ;
-                    dcat:accessURL <https://github.com/Ludee> ;
-                ]
-            ) ;
-            dct:date "2020-01-01"^^xsd:date ;
-            dct:description "A dataset for the OEMetadata examples."^^xsd:string ;
-            dct:language
-                "de-DE"^^xsd:string ,
-                "en-GB"^^xsd:string ;
-            dct:license
-                [
-                    rdfs:label "ODbL-1.0"^^xsd:string ;
-                    dct:rights "https://github.com/OpenEnergyPlatform/oemetadata/blob/production/LICENSE.txt"^^xsd:string ;
-                    dct:rightsHolder "© Reiner Lemoine Institut"^^xsd:string ;
-                    dct:title "Open Data Commons Open Database License 1.0"^^xsd:string ;
-                    rdfs:comment "You are free to share and change, but you must attribute, and share derivations under the same license. See https://tldrlegal.com/license/odc-open-database-license-(odbl) for further information."^^xsd:string ;
-                    dcat:accessURL <https://opendatacommons.org/licenses/odbl/1-0/index.html> ;
-                ] ;
-            dct:spatial
-                [
-                    rdfs:label "European Union"^^xsd:string ;
-                    sc:sameAs <http://www.wikidata.org/entity/Q458> ;
-                ] ;
-            dct:subject
-                [
-                    rdfs:label "energy"^^xsd:string ;
-                    sc:sameAs oeo:OEO_00000150 ;
-                ] ;
-            dct:title "OEP OEMetadata Dataset"^^xsd:string ;
-            sc:image "https://openenergyplatform.org/static/img/about/OpenEnergyFamily_GroupPhoto2.png"^^xsd:anyURI ;
-            sc:review <https://openenergyplatform.org/database/> ;
-            dcat:accessURL <https://openenergyplatform.org/database/tables/oemetadata_table_template> ;
-            dcat:dataset
-                [
-                    rdfs:label "oemetadata_table_example"^^xsd:string ;
-                    dct:dateSubmitted "2024-10-11"^^xsd:date ;
-                    dct:description "Example metadata and table used to illustrate the OEMetadata structure and features."^^xsd:string ;
-                    dct:format "csv"^^xsd:string ;
-                    dct:identifier "example.csv"^^xsd:string ;
-                    dct:issued "2024-10-15"^^xsd:date ;
-                    dct:license
-                        [
-                            rdfs:label "ODbL-1.0"^^xsd:string ;
-                            dct:rights "https://github.com/OpenEnergyPlatform/oemetadata/blob/production/LICENSE.txt"^^xsd:string ;
-                            dct:rightsHolder "© Reiner Lemoine Institut"^^xsd:string ;
-                            dct:title "Open Data Commons Open Database License 1.0"^^xsd:string ;
-                            rdfs:comment "You are free to share and change, but you must attribute, and share derivations under the same license. See https://tldrlegal.com/license/odc-open-database-license-(odbl) for further information."^^xsd:string ;
-                            dcat:accessURL <https://opendatacommons.org/licenses/odbl/1-0/index.html> ;
-                        ] ;
-                    dct:source
-                        [
-                            dct:description "A Report of the Intergovernmental Panel on Climate Change."^^xsd:string ;
-                            dct:license
-                                [
-                                    rdfs:label "CC-BY-4.0"^^xsd:string ;
-                                    dct:rights "https://www.ipcc.ch/copyright/"^^xsd:string ;
-                                    dct:rightsHolder "© Intergovernmental Panel on Climate Change 2023"^^xsd:string ;
-                                    dct:title "Creative Commons Attribution 4.0 International"^^xsd:string ;
-                                    rdfs:comment "You are free to share and change, but you must attribute. See https://www.tldrlegal.com/license/creative-commons-attribution-4-0-international-cc-by-4 for further information."^^xsd:string ;
-                                    dcat:accessURL <https://creativecommons.org/licenses/by/4.0/legalcode> ;
-                                ] ;
-                            dct:title "IPCC Sixth Assessment Report (AR6) - Climate Change 2023 - Synthesis Report"^^xsd:string ;
-                            fabio:hasPublicationYear "2023"^^xsd:gYear ;
-                            sc:author
-                                "Hoesung Lee"^^xsd:string ,
-                                "José Romero"^^xsd:string ,
-                                "The Core Writing Team"^^xsd:string ;
-                            dcat:accessURL "https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_FullVolume.pdf"^^xsd:anyURI ;
-                        ] ;
-                    dct:spatial
-                        [
-                            rdfs:label "Berlin"^^xsd:string ;
-                            dct:conformsTo EPSG:4326 ;
-                            sc:sameAs <http://www.wikidata.org/entity/Q64> ;
-                            dcat:bbox (
-                                13.08825
-                                52.33859
-                                13.76104
-                                52.6754
-                            ) ;
-                            dcat:spatialResolutionInMeters 100.0 ;
-                            oeo:OEO_00040010 "m"^^xsd:string ;
-                        ] ;
-                    dct:subject
-                        [
-                            rdfs:label "energy"^^xsd:string ;
-                            sc:sameAs oeo:OEO_00000150 ;
-                        ] ;
-                    dct:temporal
-                        [
-                            dbo:endDateTime "2020-01-01T23:59:30+01:00"^^xsd:dateTime ;
-                            dbo:startDateTime "2020-01-01T00:00:00+01:00"^^xsd:dateTime ;
-                            dct:date "2020-01-01"^^xsd:date ;
-                            dct:format "left"^^xsd:string ;
-                            dcat:temporalResolution 15.0 ;
-                            oeo:OEO_00040010 "min"^^xsd:string ;
-                            oeo:OEO_00140068 "current"^^xsd:string ;
-                        ] ;
-                    dct:title "OEMetadata Table Example"^^xsd:string ;
-                    dct:type "table"^^xsd:string ;
-                    fabio:hasEmbargoDate "2025-01-01"^^xsd:date ;
-                    sc:location
-                        [
-                            sc:address "Rudower Chaussee 12, 12489 Berlin"^^xsd:string ;
-                            sc:latitude 52.432822 ;
-                            sc:longitude 13.5351004 ;
-                            sc:sameAs <http://www.wikidata.org/entity/Q77077223> ;
-                        ] ;
-                    sc:review <https://openenergyplatform.org/database/> ;
-                    csvw:decimalChar "."^^xsd:string ;
-                    csvw:delimiter ";"^^xsd:string ;
-                    csvw:encoding "UTF-8"^^xsd:string ;
-                    csvw:tableSchema
-                        [
-                            csvw:column (
-                                _:cb1ac3a701e375e7ed4962917242083aeeab9b82b2666615991b89b89c26ab3257c
-                                _:cb172ba2b5cff7ad69ef7e38ecc2e42b5d8e06f5b0c2bc8dfe7c7c8fae587fbd5dd
-                                _:cb1f7a3d114f18cb3138ecf2f02a10128290e9511e2197cfe80fb16c17acc15dbf4
-                                _:cb14608078563e69e181c26d1a85d63a416103f6d93bbab096aee1e7071a559e8c7
-                                _:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6
-                                _:cb2b3552ddfd8a89db322a5a3f772b8ed5ceb2cbd68feed509edfb6bca78acda86b
-                                _:cb193fcdfe98f4fc0d5120aea1622c722dcf5f7b6ddfff09c37766f39c39a39c599
-                                _:cb161a13517c575ab51ba93f62e64501addde400dc3327b0e2d98508a1e4394d756
-                            ) ;
-                            csvw:foreignKey
-                                [
-                                    csvw:column (
-                                        "version"^^xsd:string
-                                    ) ;
-                                    csvw:reference
-                                        [
-                                            csvw:column (
-                                                "version"^^xsd:string
-                                            ) ;
-                                            csvw:resource "example_version.csv"^^xsd:string ;
-                                        ] ;
-                                ] ;
-                            csvw:primaryKey "id"^^xsd:string ;
-                        ] ;
-                    dcat:keyword
-                        "NFDI4Energy"^^xsd:string ,
-                        "ODbL-1.0"^^xsd:string ,
-                        "example"^^xsd:string ;
-                    foaf:topic "model_draft"^^xsd:string ;
-                    databus:artifact <https://databus.openenergyplatform.org/oeplatform/supply/wri_global_power_plant_database/2022-11-07/wri_global_power_plant_database_variant=data.csv> ;
-                ] ;
-            dcat:keyword
-                "NFDI4Energy"^^xsd:string ,
-                "ODbL-1.0"^^xsd:string ,
-                "example"^^xsd:string ;
-            dcat:version "0.1.0"^^xsd:string ;
-            prov:wasGeneratedBy
-                [
-                    dct:publisher "Open Energy Platform (OEP)"^^xsd:string ;
-                    dct:title "NFDI4Energy"^^xsd:string ;
-                    sc:codeRepository <https://github.com/NFDI4Energy> ;
-                    sc:email "contact@example.com"^^xsd:string ;
-                    sc:funder "Deutsche Forschungsgemeinschaft (DFG)"^^xsd:string ;
-                    sc:funding "501865131"^^xsd:string ;
-                    sc:logo <https://upload.wikimedia.org/wikipedia/commons/8/86/DFG-logo-blau.svg> ;
-                    rdfs:seeAlso <https://nfdi4energy.uol.de/sites/about_us/> ;
-                    foaf:homepage <https://nfdi4energy.uol.de/> ;
-                    foaf:logo <https://github.com/OpenEnergyPlatform/organisation/blob/production/logo/OpenEnergyFamily_Logo_OpenEnergyPlatform.svg> ;
-                ] ;
-            prov:wasInfluencedBy
-                [
-                    sc:applicationCategory "Library"^^xsd:string ;
-                    sc:name "open-mastr"^^xsd:string ;
-                    sc:programmingLanguage "Python"^^xsd:string ;
-                    sc:softwareVersion "0.17.1"^^xsd:string ;
-                    sc:url <https://github.com/OpenEnergyPlatform/open-MaStR> ;
-                    rdfs:comment "Example data transformation software."^^xsd:string ;
-                ] ;
-            databus:artifact <https://databus.openenergyplatform.org/oeplatform/supply/wri_global_power_plant_database> ;
-        ] ;
 .
 
 _:cb14608078563e69e181c26d1a85d63a416103f6d93bbab096aee1e7071a559e8c7

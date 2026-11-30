@@ -38,7 +38,7 @@
         "null"
       ],
       "examples": [
-        "https://openenergyplatform.org/database/tables/oemetadata_table_template"
+        "https://openenergyplatform.org/database/datasets/test"
       ],
       "badge": "Bronze",
       "title": "Dataset Name"
