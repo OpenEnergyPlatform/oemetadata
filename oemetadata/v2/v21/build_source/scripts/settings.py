@@ -17,7 +17,6 @@ SCHEMA_REFS = SCHEMA_BUILD_PATH / "schemas"
 SCHEMA_EXAMPLE_FIELDS = SCHEMA_BUILD_PATH / "scripts/example/fields.json"
 SCHEMA_EXAMPLE_PROV = SCHEMA_BUILD_PATH / "scripts/example/contributors.json"
 RESOLVED_SCHEMA_FILE_NAME = VERSION_PATH / "schema.json"
-EXPECTED_SCHEMA_PATH = VERSION_PATH / "schema.json"
 CONTEXT_PATH = VERSION_PATH / "context.json"
 
 EXAMPLE_PATH = VERSION_PATH / "example.json"
