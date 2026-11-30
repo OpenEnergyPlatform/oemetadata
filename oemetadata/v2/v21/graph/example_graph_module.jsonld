@@ -1011,7 +1011,7 @@
             "isAbout": [
               {
                 "name": "wind farm",
-                "iri": "https://openenergyplatform.org/ontology/oeo/OEO_00000447/",
+                "iri": "https://openenergyplatform.org/ontology/oeo/OEO_00000447",
                 "mappingRelation": "skos:exactMatch"
               }
             ],
@@ -1019,13 +1019,13 @@
               {
                 "value": "onshore",
                 "name": "onshore wind farm",
-                "@id": "https://openenergyplatform.org/ontology/oeo/OEO_00000311/",
+                "@id": "https://openenergyplatform.org/ontology/oeo/OEO_00000311",
                 "mappingRelation": "skos:exactMatch"
               },
               {
                 "value": "offshore",
                 "name": "offshore wind farm",
-                "@id": "https://openenergyplatform.org/ontology/oeo/OEO_00000308/",
+                "@id": "https://openenergyplatform.org/ontology/oeo/OEO_00000308",
                 "mappingRelation": "skos:exactMatch"
               }
             ]
@@ -1039,7 +1039,7 @@
             "isAbout": [
               {
                 "name": "year",
-                "iri": "https://openenergyplatform.org/ontology/oeo/UO_0000036/",
+                "iri": "https://openenergyplatform.org/ontology/oeo/UO_0000036",
                 "mappingRelation": "skos:exactMatch"
               }
             ],
@@ -1054,7 +1054,7 @@
             "isAbout": [
               {
                 "name": "nameplate capacity",
-                "iri": "https://openenergyplatform.org/ontology/oeo/OEO_00230003/",
+                "iri": "https://openenergyplatform.org/ontology/oeo/OEO_00230003",
                 "mappingRelation": "skos:exactMatch"
               }
             ],

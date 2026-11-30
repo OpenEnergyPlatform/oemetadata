@@ -27,13 +27,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     dct:title "Creative Commons Zero v1.0 Universal"^^xsd:string ;
 .
 
-<https://openenergyplatform.org/ontology/oeo/OEO_00000308/>
+oeo:OEO_00000308
     rdfs:label "offshore wind farm"^^xsd:string ;
     rdf:predicate skos:exactMatch ;
     rdf:value "offshore"^^xsd:string ;
 .
 
-<https://openenergyplatform.org/ontology/oeo/OEO_00000311/>
+oeo:OEO_00000311
     rdfs:label "onshore wind farm"^^xsd:string ;
     rdf:predicate skos:exactMatch ;
     rdf:value "onshore"^^xsd:string ;
@@ -43,16 +43,16 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     sc:ratingValue "Platinum"^^xsd:string ;
 .
 
-[]    sssom:object_label "wind farm"^^xsd:string ;
-    rdf:object <https://openenergyplatform.org/ontology/oeo/OEO_00000447/> ;
-    rdf:predicate skos:exactMatch ;
-    rdf:subject _:cb190eb92acca92123c587027f98e87321358e1ef09e4a55b2a6f4993fc9daee738 ;
-.
-
 []    sssom:object_label "identifier"^^xsd:string ;
     rdf:object obo:IAO_0020000 ;
     rdf:predicate skos:exactMatch ;
     rdf:subject _:cb1ac3a701e375e7ed4962917242083aeeab9b82b2666615991b89b89c26ab3257c ;
+.
+
+[]    sssom:object_label "wind farm"^^xsd:string ;
+    rdf:object oeo:OEO_00000447 ;
+    rdf:predicate skos:exactMatch ;
+    rdf:subject _:cb1f7a3d114f18cb3138ecf2f02a10128290e9511e2197cfe80fb16c17acc15dbf4 ;
 .
 
 []    sssom:object_label "version number"^^xsd:string ;
@@ -61,28 +61,28 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     rdf:subject _:cb193fcdfe98f4fc0d5120aea1622c722dcf5f7b6ddfff09c37766f39c39a39c599 ;
 .
 
+[]    sssom:object_label "year"^^xsd:string ;
+    rdf:object oeo:UO_0000036 ;
+    rdf:predicate skos:exactMatch ;
+    rdf:subject _:cb14608078563e69e181c26d1a85d63a416103f6d93bbab096aee1e7071a559e8c7 ;
+.
+
 []    sssom:object_label "Operating Mode Status"^^xsd:string ;
     rdf:object <https://ontology.brickschema.org/brick/Operating_Mode_Status> ;
     rdf:predicate skos:exactMatch ;
     rdf:subject _:cb31b69fe007e86b3c7476bdf915b4f1cadef6edc8d5a12e0b2412db00c62752b97 ;
 .
 
-[]    sssom:object_label "year"^^xsd:string ;
-    rdf:object <https://openenergyplatform.org/ontology/oeo/UO_0000036/> ;
-    rdf:predicate skos:exactMatch ;
-    rdf:subject _:cb14608078563e69e181c26d1a85d63a416103f6d93bbab096aee1e7071a559e8c7 ;
-.
-
-[]    sssom:object_label "nameplate capacity"^^xsd:string ;
-    rdf:object <https://openenergyplatform.org/ontology/oeo/OEO_00230003/> ;
-    rdf:predicate skos:exactMatch ;
-    rdf:subject _:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6 ;
-.
-
 []    sssom:object_label "comment"^^xsd:string ;
     rdf:object <http://semanticscience.org/resource/SIO_001167> ;
     rdf:predicate skos:exactMatch ;
     rdf:subject _:cb1701e941a0a26b7817d5970caba1544b0286f20955eb8a2fc0bc2a2d9a088b734 ;
+.
+
+[]    sssom:object_label "nameplate capacity"^^xsd:string ;
+    rdf:object oeo:OEO_00230003 ;
+    rdf:predicate skos:exactMatch ;
+    rdf:subject _:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6 ;
 .
 
 []    dct:conformsTo <https://github.com/OpenEnergyPlatform/oemetadata/releases/tag/v2.1.0> ;
@@ -235,7 +235,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
                             csvw:column (
                                 _:cb1ac3a701e375e7ed4962917242083aeeab9b82b2666615991b89b89c26ab3257c
                                 _:cb1c3c0b5cfbe6072eac10f26ed14a9071ac01c5e242f966db953342697c3c9d0cf
-                                _:cb190eb92acca92123c587027f98e87321358e1ef09e4a55b2a6f4993fc9daee738
+                                _:cb1f7a3d114f18cb3138ecf2f02a10128290e9511e2197cfe80fb16c17acc15dbf4
                                 _:cb14608078563e69e181c26d1a85d63a416103f6d93bbab096aee1e7071a559e8c7
                                 _:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6
                                 _:cb31b69fe007e86b3c7476bdf915b4f1cadef6edc8d5a12e0b2412db00c62752b97
@@ -313,15 +313,6 @@ _:cb1701e941a0a26b7817d5970caba1544b0286f20955eb8a2fc0bc2a2d9a088b734
     csvw:datatype "string"^^xsd:string ;
 .
 
-_:cb190eb92acca92123c587027f98e87321358e1ef09e4a55b2a6f4993fc9daee738
-    rdfs:label "type"^^xsd:string ;
-    dct:description "Type of wind farm"^^xsd:string ;
-    csvw:datatype "string"^^xsd:string ;
-    prov:value
-        <https://openenergyplatform.org/ontology/oeo/OEO_00000308/> ,
-        <https://openenergyplatform.org/ontology/oeo/OEO_00000311/> ;
-.
-
 _:cb193fcdfe98f4fc0d5120aea1622c722dcf5f7b6ddfff09c37766f39c39a39c599
     rdfs:label "version"^^xsd:string ;
     dct:description "Version"^^xsd:string ;
@@ -346,6 +337,15 @@ _:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6
     dct:description "Bruttoleistung"^^xsd:string ;
     csvw:datatype "number"^^xsd:string ;
     oeo:OEO_00040010 "MW"^^xsd:string ;
+.
+
+_:cb1f7a3d114f18cb3138ecf2f02a10128290e9511e2197cfe80fb16c17acc15dbf4
+    rdfs:label "type"^^xsd:string ;
+    dct:description "Type of wind farm"^^xsd:string ;
+    csvw:datatype "string"^^xsd:string ;
+    prov:value
+        oeo:OEO_00000308 ,
+        oeo:OEO_00000311 ;
 .
 
 _:cb31b69fe007e86b3c7476bdf915b4f1cadef6edc8d5a12e0b2412db00c62752b97
