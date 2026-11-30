@@ -35,7 +35,7 @@
                   "https://openenergyplatform.org/ontology/oeo/OEO_00020003"
                 ],
                 "badge": "Module",
-                "title": "Supply Technologies Subject Identifier",
+                "title": "Supply Technologies Subject IRI",
                 "format": "uri"
               }
             },
@@ -73,7 +73,7 @@
                   "https://openenergyplatform.org/ontology/oeo/OEO_00020366"
                 ],
                 "badge": "Module",
-                "title": "Storage Technologies Subject Identifier",
+                "title": "Storage Technologies Subject IRI",
                 "format": "uri"
               }
             },
@@ -111,7 +111,7 @@
                   "https://openenergyplatform.org/ontology/oeo/OEO_00000200"
                 ],
                 "badge": "Module",
-                "title": "Supply Grid Subject Identifier",
+                "title": "Supply Grid Subject IRI",
                 "format": "uri"
               }
             },
@@ -149,7 +149,7 @@
                   "https://openenergyplatform.org/ontology/oeo/OEO_00140080"
                 ],
                 "badge": "Module",
-                "title": "Final Energy Carrier Subject Identifier",
+                "title": "Final Energy Carrier Subject IRI",
                 "format": "uri"
               }
             },
@@ -187,7 +187,7 @@
                   "https://openenergyplatform.org/ontology/oeo/OEO_00000128"
                 ],
                 "badge": "Module",
-                "title": "Demand Sectors Subject Identifier",
+                "title": "Demand Sectors Subject IRI",
                 "format": "uri"
               }
             },
