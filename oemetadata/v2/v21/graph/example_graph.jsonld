@@ -18,7 +18,6 @@
     "skos": "http://www.w3.org/2004/02/skos/core#",
     "sssom": "https://w3id.org/sssom/",
     "xsd": "http://www.w3.org/2001/XMLSchema#",
-    "iri": "@id",
     "databusId": {
       "@id": "databus:artifact",
       "@type": "@id"
@@ -170,55 +169,55 @@
       "@id": "oeo:OEO_00370003",
       "@container": "@set",
       "@context": {
+        "iri": "@id",
         "name": {
           "@id": "rdfs:label",
           "@type": "xsd:string"
-        },
-        "iri": "@id"
+        }
       }
     },
     "storageTechnologies": {
       "@id": "oeo:OEO_00370003",
       "@container": "@set",
       "@context": {
+        "iri": "@id",
         "name": {
           "@id": "rdfs:label",
           "@type": "xsd:string"
-        },
-        "iri": "@id"
+        }
       }
     },
     "supplyGrid": {
       "@id": "oeo:OEO_00370000",
       "@container": "@set",
       "@context": {
+        "iri": "@id",
         "name": {
           "@id": "rdfs:label",
           "@type": "xsd:string"
-        },
-        "iri": "@id"
+        }
       }
     },
     "finalEnergyCarrier": {
       "@id": "oeo:OEO_00370001",
       "@container": "@set",
       "@context": {
+        "iri": "@id",
         "name": {
           "@id": "rdfs:label",
           "@type": "xsd:string"
-        },
-        "iri": "@id"
+        }
       }
     },
     "demandSectors": {
       "@id": "oeo:OEO_00020519",
       "@container": "@set",
       "@context": {
+        "iri": "@id",
         "name": {
           "@id": "rdfs:label",
           "@type": "xsd:string"
-        },
-        "iri": "@id"
+        }
       }
     },
     "moduleDescription": {
