@@ -16,6 +16,12 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX sssom: <https://w3id.org/sssom/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
+<https://openenergyplatform.org/database/datasets/test#metadata>
+    dct:conformsTo <https://github.com/OpenEnergyPlatform/oemetadata/releases/tag/v2.1.0> ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0> ;
+    foaf:primaryTopic <https://openenergyplatform.org/database/datasets/test> ;
+.
+
 <https://creativecommons.org/publicdomain/zero/1.0>
     rdfs:label "CC0-1.0"^^xsd:string ;
     dct:title "Creative Commons Zero v1.0 Universal"^^xsd:string ;
@@ -23,38 +29,10 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://openenergyplatform.org/database/datasets/test>
     rdfs:label "oep_oemetadata"^^xsd:string ;
-    dct:contributor (
-
-        [
-            obo:RO_0000087 "Creator"^^xsd:string ;
-            dct:modified "2026-04-09"^^xsd:date ;
-            dct:title "Ludwig Hülk"^^xsd:string ;
-            dct:type "dataset"^^xsd:string ;
-            sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
-            rdfs:comment "Date of dataset creation"^^xsd:string ;
-            dcat:accessURL <https://github.com/Ludee> ;
-        ]
-
-        [
-            obo:RO_0000087 "DataCollector"^^xsd:string ;
-            dct:modified "2024-11-19"^^xsd:date ;
-            dct:title "Ludwig Hülk"^^xsd:string ;
-            dct:type "data"^^xsd:string ;
-            sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
-            rdfs:comment "Date of data creation"^^xsd:string ;
-            dcat:accessURL <https://github.com/Ludee> ;
-        ]
-
-        [
-            obo:RO_0000087 "DataCurator"^^xsd:string ;
-            dct:modified "2024-11-30"^^xsd:date ;
-            dct:title "Ludwig Hülk"^^xsd:string ;
-            dct:type "metadata"^^xsd:string ;
-            sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
-            rdfs:comment "Date of metadata creation"^^xsd:string ;
-            dcat:accessURL <https://github.com/Ludee> ;
-        ]
-    ) ;
+    dct:contributor
+        <https://openenergyplatform.org/database/datasets/test#contributor-1> ,
+        <https://openenergyplatform.org/database/datasets/test#contributor-2> ,
+        <https://openenergyplatform.org/database/datasets/test#contributor-3> ;
     dct:date "2020-01-01"^^xsd:date ;
     dct:description "A dataset for the OEMetadata examples."^^xsd:string ;
     dct:language
@@ -126,6 +104,36 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     oeo:OEO_00370003
         oeo:OEO_00020003 ,
         oeo:OEO_00020366 ;
+.
+
+<https://openenergyplatform.org/database/datasets/test#contributor-1>
+    obo:RO_0000087 "Creator"^^xsd:string ;
+    dct:modified "2026-04-09"^^xsd:date ;
+    dct:title "Ludwig Hülk"^^xsd:string ;
+    dct:type "dataset"^^xsd:string ;
+    sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
+    rdfs:comment "Date of dataset creation"^^xsd:string ;
+    dcat:accessURL <https://github.com/Ludee> ;
+.
+
+<https://openenergyplatform.org/database/datasets/test#contributor-2>
+    obo:RO_0000087 "DataCollector"^^xsd:string ;
+    dct:modified "2024-11-19"^^xsd:date ;
+    dct:title "Ludwig Hülk"^^xsd:string ;
+    dct:type "data"^^xsd:string ;
+    sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
+    rdfs:comment "Date of data creation"^^xsd:string ;
+    dcat:accessURL <https://github.com/Ludee> ;
+.
+
+<https://openenergyplatform.org/database/datasets/test#contributor-3>
+    obo:RO_0000087 "DataCurator"^^xsd:string ;
+    dct:modified "2024-11-30"^^xsd:date ;
+    dct:title "Ludwig Hülk"^^xsd:string ;
+    dct:type "metadata"^^xsd:string ;
+    sc:memberOf "Reiner Lemoine Institut"^^xsd:string ;
+    rdfs:comment "Date of metadata creation"^^xsd:string ;
+    dcat:accessURL <https://github.com/Ludee> ;
 .
 
 <https://openenergyplatform.org/database/tables/oemetadata_table_template>
@@ -206,39 +214,40 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     csvw:decimalChar "."^^xsd:string ;
     csvw:delimiter ";"^^xsd:string ;
     csvw:encoding "UTF-8"^^xsd:string ;
-    csvw:tableSchema
-        [
-            csvw:column (
-                <https://openenergyplatform.org/database/tables/oemetadata_table_template#id>
-                <https://openenergyplatform.org/database/tables/oemetadata_table_template#name>
-                <https://openenergyplatform.org/database/tables/oemetadata_table_template#type>
-                <https://openenergyplatform.org/database/tables/oemetadata_table_template#year>
-                <https://openenergyplatform.org/database/tables/oemetadata_table_template#value>
-                <https://openenergyplatform.org/database/tables/oemetadata_table_template#is_active>
-                <https://openenergyplatform.org/database/tables/oemetadata_table_template#version>
-                <https://openenergyplatform.org/database/tables/oemetadata_table_template#comment>
-            ) ;
-            csvw:foreignKey
-                [
-                    csvw:column (
-                        "version"^^xsd:string
-                    ) ;
-                    csvw:reference
-                        [
-                            csvw:column (
-                                "version"^^xsd:string
-                            ) ;
-                            csvw:resource "example_version.csv"^^xsd:string ;
-                        ] ;
-                ] ;
-            csvw:primaryKey "id"^^xsd:string ;
-        ] ;
+    csvw:tableSchema <https://openenergyplatform.org/database/tables/oemetadata_table_template#table-schema> ;
     dcat:keyword
         "NFDI4Energy"^^xsd:string ,
         "ODbL-1.0"^^xsd:string ,
         "example"^^xsd:string ;
     foaf:topic "model_draft"^^xsd:string ;
     databus:artifact <https://databus.openenergyplatform.org/oeplatform/supply/wri_global_power_plant_database/2022-11-07/wri_global_power_plant_database_variant=data.csv> ;
+.
+
+<https://openenergyplatform.org/database/tables/oemetadata_table_template#table-schema>
+    csvw:column (
+        <https://openenergyplatform.org/database/tables/oemetadata_table_template#id>
+        <https://openenergyplatform.org/database/tables/oemetadata_table_template#name>
+        <https://openenergyplatform.org/database/tables/oemetadata_table_template#type>
+        <https://openenergyplatform.org/database/tables/oemetadata_table_template#year>
+        <https://openenergyplatform.org/database/tables/oemetadata_table_template#value>
+        <https://openenergyplatform.org/database/tables/oemetadata_table_template#is_active>
+        <https://openenergyplatform.org/database/tables/oemetadata_table_template#version>
+        <https://openenergyplatform.org/database/tables/oemetadata_table_template#comment>
+    ) ;
+    csvw:foreignKey
+        [
+            csvw:column (
+                "version"^^xsd:string
+            ) ;
+            csvw:reference
+                [
+                    csvw:column (
+                        "version"^^xsd:string
+                    ) ;
+                    csvw:resource "example_version.csv"^^xsd:string ;
+                ] ;
+        ] ;
+    csvw:primaryKey "id"^^xsd:string ;
 .
 
 oeo:OEO_00000128
@@ -332,11 +341,6 @@ oeo:OEO_00140080
     rdfs:label "year"^^xsd:string ;
     dct:description "Reference year"^^xsd:string ;
     csvw:datatype "integer"^^xsd:string ;
-.
-
-[]    dct:conformsTo <https://github.com/OpenEnergyPlatform/oemetadata/releases/tag/v2.1.0> ;
-    dct:license <https://creativecommons.org/publicdomain/zero/1.0> ;
-    foaf:primaryTopic <https://openenergyplatform.org/database/datasets/test> ;
 .
 
 []    rdf:object obo:IAO_0020000 ;

@@ -21,18 +21,24 @@ def combine(example: dict, context: dict) -> dict:
 
 
 def identify(document: dict) -> dict:
-    """Give resources and fields IRIs below the IRI of the dataset.
+    """Give the main nodes of the graph IRIs derived from the dataset `path`.
 
-    The context maps `path` to `@id`. The dataset `path` is an absolute
-    IRI, the resource `path` is usually relative (e.g. `example.csv`).
-    Setting `@base` to the dataset IRI resolves it below the dataset:
-    `…/oemetadata_table_template/example.csv`.
+    The context maps `path` to `@id`, so dataset and resources are already
+    identified by their `path`. A relative resource `path` (e.g. `example.csv`)
+    is resolved below the dataset by setting `@base` to the dataset IRI.
 
-    Fields get the resource `path` plus the field name as fragment, which
-    JSON-LD resolves the same way: `…/example.csv#year`. The context cannot
-    do this itself, because JSON-LD cannot build an IRI from two values.
+    The context cannot name the remaining nodes, because JSON-LD cannot build
+    an IRI from two values. This function adds:
 
-    Without an absolute dataset `path`, everything stays as it is.
+    * metadata record: `<dataset>#metadata`
+    * contributions: `<dataset>#contributor-1`, `#contributor-2`, ...
+    * table schema: `<resource>#table-schema`
+    * fields: `<resource>#<field name>`
+
+    `table-schema` contains a hyphen, which is not allowed in field names,
+    so it cannot collide with a field fragment.
+
+    Without an absolute dataset `path`, the document stays unchanged.
     """
     document = copy.deepcopy(document)
     dataset_iri = document.get("path") or ""
@@ -44,11 +50,19 @@ def identify(document: dict) -> dict:
         "@base": dataset_iri.rstrip("/") + "/",
     }
 
+    if isinstance(document.get("metaMetadata"), dict):
+        document["metaMetadata"]["@id"] = f"{dataset_iri}#metadata"
+
+    for number, contributor in enumerate(document.get("contributors") or [], start=1):
+        contributor["@id"] = f"{dataset_iri}#contributor-{number}"
+
     for resource in document.get("resources", []):
         resource_path = resource.get("path")
-        if not resource_path:
+        schema = resource.get("schema")
+        if not resource_path or not isinstance(schema, dict):
             continue
-        for field in resource.get("schema", {}).get("fields", []):
+        schema["@id"] = f"{resource_path}#table-schema"
+        for field in schema.get("fields", []):
             if field.get("name"):
                 field["@id"] = f"{resource_path}#{quote(field['name'], safe='')}"
     return document

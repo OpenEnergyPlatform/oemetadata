@@ -132,7 +132,7 @@
     },
     "contributors": {
       "@id": "dct:contributor",
-      "@container": "@list",
+      "@container": "@set",
       "@context": {
         "title": {
           "@id": "dct:title",
