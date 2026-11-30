@@ -36,6 +36,8 @@ from settings import (
     LOG_FORMAT,
 )
 
+from oemetadata.v2.v21.graph.build import build
+
 
 ENCODING = "utf-8"
 
@@ -49,19 +51,11 @@ def read_json(path: Path) -> dict:
     return json.loads(path.read_text(encoding=ENCODING))
 
 
-def combine(example: dict, context: dict) -> dict:
-    """Replace the remote @context of the example with the local context."""
-    return {
-        "@context": context["@context"],
-        **{key: value for key, value in example.items() if key != "@context"},
-    }
-
-
 def create_graph(
     example_path: Path, context: dict, jsonld_path: Path, ttl_path: Path
 ) -> None:
     """Write the combined JSON-LD file and the resulting Turtle graph."""
-    combined = combine(read_json(example_path), context)
+    combined = build(read_json(example_path), context)
 
     jsonld_path.write_text(
         json.dumps(combined, indent=2, ensure_ascii=False) + "\n",

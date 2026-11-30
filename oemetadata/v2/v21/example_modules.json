@@ -264,7 +264,7 @@
             "isAbout": [
               {
                 "name": "power generation technology",
-                "iri": "https://openenergy-platform.org/ontology/oeo/OEO_00010423",
+                "iri": "https://openenergyplatform.org/ontology/oeo/OEO_00010423",
                 "mappingRelation": "skos:exactMatch"
               }
             ],
@@ -272,7 +272,7 @@
               {
                 "value": "wind",
                 "name": "wind power technology",
-                "@id": "https://openenergyplatform.org/ontology/oeo/OEO_00010424",
+                "iri": "https://openenergyplatform.org/ontology/oeo/OEO_00010424",
                 "mappingRelation": "skos:exactMatch"
               }
             ]
@@ -294,13 +294,13 @@
               {
                 "value": "onshore",
                 "name": "onshore wind farm",
-                "@id": "https://openenergyplatform.org/ontology/oeo/OEO_00000311",
+                "iri": "https://openenergyplatform.org/ontology/oeo/OEO_00000311",
                 "mappingRelation": "skos:exactMatch"
               },
               {
                 "value": "offshore",
                 "name": "offshore wind farm",
-                "@id": "https://openenergyplatform.org/ontology/oeo/OEO_00000308",
+                "iri": "https://openenergyplatform.org/ontology/oeo/OEO_00000308",
                 "mappingRelation": "skos:exactMatch"
               }
             ]
@@ -314,7 +314,7 @@
             "isAbout": [
               {
                 "name": "year",
-                "iri": "https://openenergyplatform.org/ontology/oeo/UO_0000036",
+                "iri": "http://purl.obolibrary.org/obo/UO_0000036",
                 "mappingRelation": "skos:exactMatch"
               }
             ],

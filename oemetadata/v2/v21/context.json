@@ -38,7 +38,6 @@
     },
     "spatialCoverage": {
       "@id": "dct:spatial",
-      "@type": "dct:Location",
       "@context": {
         "name": {
           "@id": "rdfs:label",
@@ -65,7 +64,7 @@
     },
     "image": {
       "@id": "sc:image",
-      "@type": "xsd:anyURI"
+      "@type": "@id"
     },
     "subject": {
       "@container": "@set",
@@ -494,7 +493,7 @@
             },
             "path": {
               "@id": "dcat:accessURL",
-              "@type": "xsd:anyURI"
+              "@type": "@id"
             },
             "sourceLicenses": {
               "@id": "dct:license",
@@ -576,7 +575,6 @@
             "fields": {
               "@id": "csvw:column",
               "@container": "@list",
-              "@type": "xsd:string",
               "@context": {
                 "name": {
                   "@id": "rdfs:label",
@@ -622,7 +620,7 @@
                       "@type": "xsd:string"
                     },
                     "name": {
-                      "@id": "rdfs:label",
+                      "@id": "sssom:object_label",
                       "@type": "xsd:string"
                     },
                     "iri": {

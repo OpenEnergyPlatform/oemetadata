@@ -22,6 +22,7 @@ from rdflib.namespace import XSD
 from oemetadata.v2.v21.context import OEMETADATA_V21_CONTEXT
 from oemetadata.v2.v21.example import OEMETADATA_V21_EXAMPLE
 from oemetadata.v2.v21.example_modules import OEMETADATA_V21_EXAMPLE_MODULES
+from oemetadata.v2.v21.graph.build import build
 from oemetadata.v2.v21.graph.example_graph import (
     OEMETADATA_V21_EXAMPLE_GRAPH_TTL,
 )
@@ -47,11 +48,8 @@ CASES = {
 
 
 def combine(example: dict) -> dict:
-    """Replace the remote @context of the example with the local context."""
-    return {
-        "@context": OEMETADATA_V21_CONTEXT["@context"],
-        **{key: value for key, value in example.items() if key != "@context"},
-    }
+    """Create the JSON-LD document exactly as create_graph.py does."""
+    return build(example, OEMETADATA_V21_CONTEXT)
 
 
 def via_turtle(graph: Graph) -> Graph:
