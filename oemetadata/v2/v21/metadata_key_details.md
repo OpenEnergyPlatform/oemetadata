@@ -192,7 +192,7 @@ If a value is not yet available, use: `ToDo`.
 |                |                                                                                                              |
 |----------------|--------------------------------------------------------------------------------------------------------------|
 | Key            | iri                                                                                                          |
-| Description    | The IRI of the ontology class that describes the subject. An OEO class is preferred.                         |
+| Description    | The IRI of the ontology class that describes the subject of the dataset. An OEO class is preferred.          |
 | Example        | [openenergyplatform.org/ontology/oeo/OEO_00000150](https://openenergyplatform.org/ontology/oeo/OEO_00000150) |
 | Ontology Class | [dct:subject](http://purl.org/dc/terms/subject)                                                              |
 | Badge          | Platinum                                                                                                     |
