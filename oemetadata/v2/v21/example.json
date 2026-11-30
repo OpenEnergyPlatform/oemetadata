@@ -221,7 +221,7 @@
             "isAbout": [
               {
                 "name": "power generation technology",
-                "iri": "http://openenergy-platform.org/ontology/oeo/OEO_00010423",
+                "iri": "https://openenergy-platform.org/ontology/oeo/OEO_00010423",
                 "mappingRelation": "skos:exactMatch"
               }
             ],
@@ -229,7 +229,7 @@
               {
                 "value": "wind",
                 "name": "wind power technology",
-                "@id": "http://openenergyplatform.org/ontology/oeo/OEO_00010424",
+                "@id": "https://openenergyplatform.org/ontology/oeo/OEO_00010424",
                 "mappingRelation": "skos:exactMatch"
               }
             ]

@@ -16,12 +16,6 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX sssom: <http://w3id.org/sssom/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-<http://openenergyplatform.org/ontology/oeo/OEO_00010424>
-    rdfs:label "wind power technology"^^xsd:string ;
-    rdf:predicate skos:exactMatch ;
-    rdf:value "wind"^^xsd:string ;
-.
-
 <https://creativecommons.org/publicdomain/zero/1.0>
     rdfs:label "CC0-1.0"^^xsd:string ;
     dct:title "Creative Commons Zero v1.0 Universal"^^xsd:string ;
@@ -47,6 +41,12 @@ oeo:OEO_00000311
     rdf:value "onshore"^^xsd:string ;
 .
 
+oeo:OEO_00010424
+    rdfs:label "wind power technology"^^xsd:string ;
+    rdf:predicate skos:exactMatch ;
+    rdf:value "wind"^^xsd:string ;
+.
+
 oeo:OEO_00020003
     rdfs:label "energy transformation"^^xsd:string ;
 .
@@ -67,6 +67,12 @@ oeo:OEO_00140080
     rdf:object obo:IAO_0020000 ;
     rdf:predicate skos:exactMatch ;
     rdf:subject _:cb1ac3a701e375e7ed4962917242083aeeab9b82b2666615991b89b89c26ab3257c ;
+.
+
+[]    sssom:object_label "power generation technology"^^xsd:string ;
+    rdf:object <https://openenergy-platform.org/ontology/oeo/OEO_00010423> ;
+    rdf:predicate skos:exactMatch ;
+    rdf:subject _:cb172ba2b5cff7ad69ef7e38ecc2e42b5d8e06f5b0c2bc8dfe7c7c8fae587fbd5dd ;
 .
 
 []    sssom:object_label "wind farm"^^xsd:string ;
@@ -255,7 +261,7 @@ oeo:OEO_00140080
                         [
                             csvw:column (
                                 _:cb1ac3a701e375e7ed4962917242083aeeab9b82b2666615991b89b89c26ab3257c
-                                _:cb1c3c0b5cfbe6072eac10f26ed14a9071ac01c5e242f966db953342697c3c9d0cf
+                                _:cb172ba2b5cff7ad69ef7e38ecc2e42b5d8e06f5b0c2bc8dfe7c7c8fae587fbd5dd
                                 _:cb1f7a3d114f18cb3138ecf2f02a10128290e9511e2197cfe80fb16c17acc15dbf4
                                 _:cb14608078563e69e181c26d1a85d63a416103f6d93bbab096aee1e7071a559e8c7
                                 _:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6
@@ -330,12 +336,6 @@ oeo:OEO_00140080
         ] ;
 .
 
-[]    sssom:object_label "power generation technology"^^xsd:string ;
-    rdf:object <http://openenergy-platform.org/ontology/oeo/OEO_00010423> ;
-    rdf:predicate skos:exactMatch ;
-    rdf:subject _:cb1c3c0b5cfbe6072eac10f26ed14a9071ac01c5e242f966db953342697c3c9d0cf ;
-.
-
 _:cb14608078563e69e181c26d1a85d63a416103f6d93bbab096aee1e7071a559e8c7
     rdfs:label "year"^^xsd:string ;
     dct:description "Reference year"^^xsd:string ;
@@ -348,6 +348,13 @@ _:cb1701e941a0a26b7817d5970caba1544b0286f20955eb8a2fc0bc2a2d9a088b734
     csvw:datatype "string"^^xsd:string ;
 .
 
+_:cb172ba2b5cff7ad69ef7e38ecc2e42b5d8e06f5b0c2bc8dfe7c7c8fae587fbd5dd
+    rdfs:label "name"^^xsd:string ;
+    dct:description "Technology Name"^^xsd:string ;
+    csvw:datatype "string"^^xsd:string ;
+    prov:value oeo:OEO_00010424 ;
+.
+
 _:cb193fcdfe98f4fc0d5120aea1622c722dcf5f7b6ddfff09c37766f39c39a39c599
     rdfs:label "version"^^xsd:string ;
     dct:description "Version"^^xsd:string ;
@@ -358,13 +365,6 @@ _:cb1ac3a701e375e7ed4962917242083aeeab9b82b2666615991b89b89c26ab3257c
     rdfs:label "id"^^xsd:string ;
     dct:description "Unique identifier"^^xsd:string ;
     csvw:datatype "integer"^^xsd:string ;
-.
-
-_:cb1c3c0b5cfbe6072eac10f26ed14a9071ac01c5e242f966db953342697c3c9d0cf
-    rdfs:label "name"^^xsd:string ;
-    dct:description "Technology Name"^^xsd:string ;
-    csvw:datatype "string"^^xsd:string ;
-    prov:value <http://openenergyplatform.org/ontology/oeo/OEO_00010424> ;
 .
 
 _:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6
