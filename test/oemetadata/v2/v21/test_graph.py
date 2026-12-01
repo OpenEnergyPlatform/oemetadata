@@ -84,7 +84,7 @@ def set_predicates(context: dict) -> set:
             if not isinstance(definition, dict):
                 continue
             iri = definition.get("@id") or definition.get("@reverse")
-            if definition.get("@container") == "@set" and iri:
+            if definition.get("@container") in {"@set", "@list"} and iri:
                 found.add(URIRef(expand(iri)))
             walk(definition.get("@context", {}))
 
