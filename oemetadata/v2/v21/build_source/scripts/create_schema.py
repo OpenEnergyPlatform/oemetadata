@@ -30,9 +30,9 @@ import sys
 from urllib.parse import urljoin
 
 from jsonschema import Draft202012Validator
+from jsonschema.exceptions import SchemaError
 from referencing import Registry, Resource
 from settings import (
-    EXPECTED_SCHEMA_PATH,
     LOG_FORMAT,
     MAIN_SCHEMA_PATH,
     RESOLVED_SCHEMA_FILE_NAME,
@@ -167,17 +167,14 @@ def resolve_and_merge(schema_path, debug):
     return schema
 
 
-def validate_schema(resolved_schema, expected_schema):
-    validator = Draft202012Validator(expected_schema)
-    errors = sorted(validator.iter_errors(resolved_schema), key=lambda e: e.path)
-    for error in errors:
-        print(f"Validation error at {list(error.path)}: {error.message}")
-
-
-# Load expected schema (without refs) for validation
-def load_expected_schema(expected_schema_path):
-    with open(expected_schema_path, encoding="utf-8") as file:
-        return json.load(file)
+def validate_schema(schema: dict) -> bool:
+    """Check that the generated schema is a valid JSON Schema (draft 2020-12)."""
+    try:
+        Draft202012Validator.check_schema(schema)
+    except SchemaError as e:
+        logger.error("Generated schema is invalid at %s: %s", list(e.path), e.message)
+        return False
+    return True
 
 
 def main(debug):
@@ -196,9 +193,8 @@ def main(debug):
             json.dump(resolved_schema, output_file, ensure_ascii=False, indent=2)
             output_file.write("\n")
 
-        # Load the expected schema and validate
-        expected_schema = load_expected_schema(EXPECTED_SCHEMA_PATH)
-        validate_schema(resolved_schema, expected_schema)
+        if not validate_schema(resolved_schema):
+            sys.exit(1)
 
         logger.info("Main execution finished.")
     except Exception as e:
