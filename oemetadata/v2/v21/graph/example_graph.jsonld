@@ -573,7 +573,7 @@
           "@context": {
             "fields": {
               "@id": "csvw:column",
-              "@container": "@list",
+              "@container": "@set",
               "@context": {
                 "name": {
                   "@id": "rdfs:label",
@@ -644,8 +644,8 @@
               "@container": "@set",
               "@context": {
                 "fields": {
-                  "@id": "csvw:column",
-                  "@container": "@list",
+                  "@id": "csvw:columnReference",
+                  "@container": "@set",
                   "@type": "xsd:string"
                 },
                 "reference": {
@@ -656,8 +656,8 @@
                       "@type": "xsd:string"
                     },
                     "fields": {
-                      "@id": "csvw:column",
-                      "@container": "@list",
+                      "@id": "csvw:columnReference",
+                      "@container": "@set",
                       "@type": "xsd:string"
                     }
                   }
@@ -713,8 +713,7 @@
         "OEMetadata-2.0.4": "https://github.com/OpenEnergyPlatform/oemetadata/releases/tag/v2.0.4",
         "OEMetadata-2.1.0": "https://github.com/OpenEnergyPlatform/oemetadata/releases/tag/v2.1.0"
       }
-    },
-    "@base": "https://openenergyplatform.org/database/datasets/test/"
+    }
   },
   "databusId": "https://databus.openenergyplatform.org/oeplatform/supply/wri_global_power_plant_database",
   "path": "https://openenergyplatform.org/database/datasets/test",
@@ -765,8 +764,7 @@
       ],
       "date": "2026-04-09",
       "object": "dataset",
-      "comment": "Date of dataset creation",
-      "@id": "https://openenergyplatform.org/database/datasets/test#contributor-1"
+      "comment": "Date of dataset creation"
     },
     {
       "title": "Ludwig Hülk",
@@ -777,8 +775,7 @@
       ],
       "date": "2024-11-19",
       "object": "data",
-      "comment": "Date of data creation",
-      "@id": "https://openenergyplatform.org/database/datasets/test#contributor-2"
+      "comment": "Date of data creation"
     },
     {
       "title": "Ludwig Hülk",
@@ -789,8 +786,7 @@
       ],
       "date": "2024-11-30",
       "object": "metadata",
-      "comment": "Date of metadata creation",
-      "@id": "https://openenergyplatform.org/database/datasets/test#contributor-3"
+      "comment": "Date of metadata creation"
     }
   ],
   "moduleDataTransformationSoftware": [
@@ -929,8 +925,7 @@
                 "mappingRelation": "skos:exactMatch"
               }
             ],
-            "valueReference": [],
-            "@id": "https://openenergyplatform.org/database/tables/oemetadata_table_template#id"
+            "valueReference": []
           },
           {
             "name": "name",
@@ -952,8 +947,7 @@
                 "iri": "https://openenergyplatform.org/ontology/oeo/OEO_00010424",
                 "mappingRelation": "skos:exactMatch"
               }
-            ],
-            "@id": "https://openenergyplatform.org/database/tables/oemetadata_table_template#name"
+            ]
           },
           {
             "name": "type",
@@ -981,8 +975,7 @@
                 "iri": "https://openenergyplatform.org/ontology/oeo/OEO_00000308",
                 "mappingRelation": "skos:exactMatch"
               }
-            ],
-            "@id": "https://openenergyplatform.org/database/tables/oemetadata_table_template#type"
+            ]
           },
           {
             "name": "year",
@@ -997,8 +990,7 @@
                 "mappingRelation": "skos:exactMatch"
               }
             ],
-            "valueReference": [],
-            "@id": "https://openenergyplatform.org/database/tables/oemetadata_table_template#year"
+            "valueReference": []
           },
           {
             "name": "value",
@@ -1013,8 +1005,7 @@
                 "mappingRelation": "skos:exactMatch"
               }
             ],
-            "valueReference": [],
-            "@id": "https://openenergyplatform.org/database/tables/oemetadata_table_template#value"
+            "valueReference": []
           },
           {
             "name": "is_active",
@@ -1029,8 +1020,7 @@
                 "mappingRelation": "skos:exactMatch"
               }
             ],
-            "valueReference": [],
-            "@id": "https://openenergyplatform.org/database/tables/oemetadata_table_template#is_active"
+            "valueReference": []
           },
           {
             "name": "version",
@@ -1045,8 +1035,7 @@
                 "mappingRelation": "skos:exactMatch"
               }
             ],
-            "valueReference": [],
-            "@id": "https://openenergyplatform.org/database/tables/oemetadata_table_template#version"
+            "valueReference": []
           },
           {
             "name": "comment",
@@ -1061,8 +1050,7 @@
                 "mappingRelation": "skos:exactMatch"
               }
             ],
-            "valueReference": [],
-            "@id": "https://openenergyplatform.org/database/tables/oemetadata_table_template#comment"
+            "valueReference": []
           }
         ],
         "primaryKey": [
@@ -1080,8 +1068,7 @@
               ]
             }
           }
-        ],
-        "@id": "https://openenergyplatform.org/database/tables/oemetadata_table_template#table-schema"
+        ]
       },
       "dialect": {
         "delimiter": ";",
@@ -1099,7 +1086,6 @@
       "name": "CC0-1.0",
       "title": "Creative Commons Zero v1.0 Universal",
       "path": "https://creativecommons.org/publicdomain/zero/1.0"
-    },
-    "@id": "https://openenergyplatform.org/database/datasets/test#metadata"
+    }
   }
 }

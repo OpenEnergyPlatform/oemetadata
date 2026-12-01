@@ -1913,6 +1913,14 @@
                               "string",
                               "null"
                             ],
+                            "enum": [
+                              "skos:exactMatch",
+                              "skos:narrowMatch",
+                              "skos:broadMatch",
+                              "skos:closeMatch",
+                              "skos:relatedMatch",
+                              null
+                            ],
                             "examples": [
                               "skos:exactMatch"
                             ],

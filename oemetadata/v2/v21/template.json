@@ -229,7 +229,7 @@
                 "value": "",
                 "name": "",
                 "iri": "",
-                "mappingRelation": ""
+                "mappingRelation": null
               }
             ]
           }

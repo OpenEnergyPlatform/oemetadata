@@ -573,7 +573,7 @@
           "@context": {
             "fields": {
               "@id": "csvw:column",
-              "@container": "@list",
+              "@container": "@set",
               "@context": {
                 "name": {
                   "@id": "rdfs:label",
@@ -644,8 +644,8 @@
               "@container": "@set",
               "@context": {
                 "fields": {
-                  "@id": "csvw:column",
-                  "@container": "@list",
+                  "@id": "csvw:columnReference",
+                  "@container": "@set",
                   "@type": "xsd:string"
                 },
                 "reference": {
@@ -656,8 +656,8 @@
                       "@type": "xsd:string"
                     },
                     "fields": {
-                      "@id": "csvw:column",
-                      "@container": "@list",
+                      "@id": "csvw:columnReference",
+                      "@container": "@set",
                       "@type": "xsd:string"
                     }
                   }
