@@ -25,7 +25,7 @@ TEMPLATE_PATH = VERSION_PATH / "template.json"
 
 GRAPH_TTL_PATH = VERSION_PATH / "graph/example_graph.ttl"
 GRAPH_JSONLD_PATH = VERSION_PATH / "graph" / "example_graph.jsonld"
-GRAPH_MODULE_TTL_PATH = VERSION_PATH / "graph/example_graph_module.ttl"
+GRAPH_MODULE_TTL_PATH = VERSION_PATH / "graph" / "example_graph_module.ttl"
 GRAPH_MODULE_JSONLD_PATH = VERSION_PATH / "graph" / "example_graph_module.jsonld"
 
 LATEST_PATH = Path("oemetadata/latest/")
