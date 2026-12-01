@@ -112,8 +112,10 @@ def find_and_replace_key(data, target_key, new_value):
     if isinstance(data, dict):
         for key, value in data.items():
             if key == target_key:
-                data[key] = new_value
-                return True  # Return True if replacement is successful
+                if value != new_value:
+                    data[key] = new_value
+                    return True  # Return True if replacement is successful
+                break
             elif isinstance(value, (dict, list)):
                 if find_and_replace_key(value, target_key, new_value):
                     return True  # Return True if replacement occurs in nested structure
@@ -154,6 +156,7 @@ if __name__ == "__main__":
             "path": "https://creativecommons.org/publicdomain/zero/1.0",
         },
     )
+    replace_key_in_json(TEMPLATE_PATH, "mappingRelation", None)
     replace_key_in_json(TEMPLATE_PATH, "mappingRelation", None)
     test_oemetadata_schema_should_validate_oemetadata_template()
     logger.info("Generation ended.")
