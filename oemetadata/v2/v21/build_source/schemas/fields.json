@@ -111,7 +111,10 @@
               },
               "unit": {
                 "description": "Specification of the unit of a field. If it does not apply, use 'null'.",
-                "type": "object",
+                "type": [
+                  "object",
+                  "null"
+                ],
                 "properties": {
                   "iri": {
                     "description": "The ontological identifier of the unit as an IRI.",
