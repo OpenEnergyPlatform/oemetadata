@@ -1,5 +1,5 @@
 {
-  "@context": "",
+  "@context": "https://openenergyplatform.org/api/v0/oemetadata/context/v21/",
   "databusId": "",
   "path": "",
   "name": "",

@@ -10,7 +10,7 @@
     "@context": {
       "description": "Explanation of metadata keys in ontology terms.",
       "examples": [
-        "https://raw.githubusercontent.com/OpenEnergyPlatform/oemetadata/production/oemetadata/latest/context.json"
+        "https://openenergyplatform.org/api/v0/oemetadata/context/v21/"
       ],
       "type": [
         "string",
