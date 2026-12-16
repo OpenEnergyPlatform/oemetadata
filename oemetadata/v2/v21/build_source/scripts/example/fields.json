@@ -84,7 +84,10 @@
     "description": "Bruttoleistung",
     "type": "number",
     "nullable": true,
-    "unit": "MW",
+    "unit": {
+      "name": "MW",
+      "iri": "http://qudt.org/vocab/unit/MegaW"
+    },
     "isAbout": [
       {
         "name": "nameplate capacity",
