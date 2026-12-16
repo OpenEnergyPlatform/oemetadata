@@ -590,7 +590,13 @@
                 "nullable": null,
                 "unit": {
                   "@id": "oeo:OEO_00040010",
-                  "@type": "xsd:string"
+                  "@context": {
+                    "iri": "@id",
+                    "name": {
+                      "@id": "rdfs:label",
+                      "@type": "xsd:string"
+                    }
+                  }
                 },
                 "isAbout": {
                   "@reverse": "rdf:subject",

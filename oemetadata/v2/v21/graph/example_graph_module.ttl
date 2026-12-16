@@ -16,6 +16,10 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX sssom: <https://w3id.org/sssom/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
+<http://qudt.org/vocab/unit/MegaW>
+    rdfs:label "MW"^^xsd:string ;
+.
+
 <https://creativecommons.org/publicdomain/zero/1.0>
     rdfs:label "CC0-1.0"^^xsd:string ;
     dct:title "Creative Commons Zero v1.0 Universal"^^xsd:string ;
@@ -204,7 +208,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     csvw:encoding "UTF-8"^^xsd:string ;
     csvw:tableSchema
         [
-            csvw:column _:cb101d71470c1e559df28b0fd5310db6e5b0d459146a68d889e2bd53c3d56b3f5c5 ,_:cb11a20da7268aa90c54b7947d5b24cbdac1c9cd7b7a7654f79e6d0de2892219dcc ,_:cb14608078563e69e181c26d1a85d63a416103f6d93bbab096aee1e7071a559e8c7 ,_:cb193fcdfe98f4fc0d5120aea1622c722dcf5f7b6ddfff09c37766f39c39a39c599 ,_:cb1ac3a701e375e7ed4962917242083aeeab9b82b2666615991b89b89c26ab3257c ,_:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6 ,_:cb25c572f3a566bde3d16ff3d70184b6421eabe3a24277e8323c37067d6dd5eadba ,_:cba4aba4121c10d747bfd437c5538fd9e6f3f27039ad16511561ff2f35c383c7df ;
+            csvw:column _:cb101d71470c1e559df28b0fd5310db6e5b0d459146a68d889e2bd53c3d56b3f5c5 ,_:cb11a20da7268aa90c54b7947d5b24cbdac1c9cd7b7a7654f79e6d0de2892219dcc ,_:cb14608078563e69e181c26d1a85d63a416103f6d93bbab096aee1e7071a559e8c7 ,_:cb193fcdfe98f4fc0d5120aea1622c722dcf5f7b6ddfff09c37766f39c39a39c599 ,_:cb1a69aa8c53d1256a2e3e80cc474827bda16a2a874f95a7677c61ba96acc11716a ,_:cb1ac3a701e375e7ed4962917242083aeeab9b82b2666615991b89b89c26ab3257c ,_:cb25c572f3a566bde3d16ff3d70184b6421eabe3a24277e8323c37067d6dd5eadba ,_:cba4aba4121c10d747bfd437c5538fd9e6f3f27039ad16511561ff2f35c383c7df ;
             csvw:foreignKey
                 [
                     csvw:columnReference "version"^^xsd:string ;
@@ -297,7 +301,7 @@ oeo:OEO_00140080
 
 []    rdf:object oeo:OEO_00230003 ;
     rdf:predicate skos:exactMatch ;
-    rdf:subject _:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6 ;
+    rdf:subject _:cb1a69aa8c53d1256a2e3e80cc474827bda16a2a874f95a7677c61ba96acc11716a ;
     sssom:object_label "nameplate capacity"^^xsd:string ;
 .
 
@@ -348,17 +352,17 @@ _:cb193fcdfe98f4fc0d5120aea1622c722dcf5f7b6ddfff09c37766f39c39a39c599
     csvw:datatype "string"^^xsd:string ;
 .
 
+_:cb1a69aa8c53d1256a2e3e80cc474827bda16a2a874f95a7677c61ba96acc11716a
+    rdfs:label "value"^^xsd:string ;
+    dct:description "Bruttoleistung"^^xsd:string ;
+    csvw:datatype "number"^^xsd:string ;
+    oeo:OEO_00040010 <http://qudt.org/vocab/unit/MegaW> ;
+.
+
 _:cb1ac3a701e375e7ed4962917242083aeeab9b82b2666615991b89b89c26ab3257c
     rdfs:label "id"^^xsd:string ;
     dct:description "Unique identifier"^^xsd:string ;
     csvw:datatype "integer"^^xsd:string ;
-.
-
-_:cb1c7895cb051a8bab02b90eb9e299c0209e73dbc9b1f5200f918ecfe71b971ade6
-    rdfs:label "value"^^xsd:string ;
-    dct:description "Bruttoleistung"^^xsd:string ;
-    csvw:datatype "number"^^xsd:string ;
-    oeo:OEO_00040010 "MW"^^xsd:string ;
 .
 
 _:cb25c572f3a566bde3d16ff3d70184b6421eabe3a24277e8323c37067d6dd5eadba

@@ -1179,9 +1179,29 @@ If a value is not yet available, use: `ToDo`.
 |                |                                                                                                                                                                                     |
 |----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Key            | **unit**                                                                                                                                                                            |
-| Description    | The unit of a field. If it does not apply, use 'null'. If the unit is given in a separate field, reference this field (e.g. 'unit'). Use a space between numbers and units (100 m). |
-| Example        | MW                                                                                                                                                                                  |
+| Description    | The unit of a field. If it does not apply, use 'null'.                                                                                                                              |
+| Example        |                                                                                                                                                                                     |
 | Ontology Class | [oeo:has unit](https://openenergyplatform.org/ontology/oeo/OEO_00040010)                                                                                                            |
+| Badge          | Silver                                                                                                                                                                              |
+| Card.          | [0..1]                                                                                                                                                                              |
+
+### Resources - Fields Keys - iri (unit)
+|                |                                                                                                                                                                                     |
+|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Key            | **iri**                                                                                                                                                                             |
+| Description    | The ontological identifier of the unit as an IRI.                                                                                                                                   |
+| Example        | [qudt:MegaW](http://qudt.org/vocab/unit/MegaW)                                                                                                                                      |
+| Ontology Class | `@id`                                                                                                                                                                               |
+| Badge          | Gold                                                                                                                                                                                |
+| Card.          | [0..1]                                                                                                                                                                              |
+
+### Resources - Fields Keys - name (unit)
+|                |                                                                                                                                                                                     |
+|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Key            | **name**                                                                                                                                                                            |
+| Description    | The name of the unit of a field. If the unit is given in a separate field, reference this field (e.g. 'unit'). Use a space between numbers and units (100 m).                       |
+| Example        | MW                                                                                                                                                                                  |
+| Ontology Class | [rdfs:label](https://www.w3.org/2000/01/rdf-schema#/label)                                                                                                                          |
 | Badge          | Silver                                                                                                                                                                              |
 | Card.          | [0..1]                                                                                                                                                                              |
 

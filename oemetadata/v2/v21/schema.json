@@ -1795,15 +1795,37 @@
                       "readOnly": true
                     },
                     "unit": {
-                      "description": "The unit of a field. If it does not apply, use 'null'. If the unit is given in a separate field, reference this field (e.g. 'unit'). Use a space between numbers and units (100 m).",
+                      "description": "Specification of the unit of a field. If it does not apply, use 'null'.",
                       "type": [
-                        "string",
+                        "object",
                         "null"
                       ],
-                      "examples": [
-                        "MW"
-                      ],
-                      "badge": "Silver",
+                      "properties": {
+                        "iri": {
+                          "description": "The ontological identifier of the unit as an IRI.",
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "examples": [
+                            "http://qudt.org/vocab/unit/MegaW"
+                          ],
+                          "badge": "Gold",
+                          "title": "Unit Identifier"
+                        },
+                        "name": {
+                          "description": "The name of the unit of a field. If the unit is given in a separate field, reference this field (e.g. 'unit'). Use a space between numbers and units (100 m).",
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "examples": [
+                            "MW"
+                          ],
+                          "badge": "Silver",
+                          "title": "Unit"
+                        }
+                      },
                       "title": "Unit"
                     },
                     "isAbout": {
