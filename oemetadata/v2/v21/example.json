@@ -1,5 +1,5 @@
 {
-  "@context": "https://raw.githubusercontent.com/OpenEnergyPlatform/oemetadata/production/oemetadata/latest/context.json",
+  "@context": "https://openenergyplatform.org/api/v0/oemetadata/context/v21/",
   "databusId": "https://databus.openenergyplatform.org/oeplatform/supply/wri_global_power_plant_database",
   "path": "https://openenergyplatform.org/database/datasets/test",
   "name": "oep_oemetadata",

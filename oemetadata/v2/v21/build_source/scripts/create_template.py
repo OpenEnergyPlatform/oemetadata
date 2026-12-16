@@ -19,7 +19,7 @@ Version: 1.0.0
 import json
 import logging
 
-from settings import LOG_FORMAT, RESOLVED_SCHEMA_FILE_NAME, TEMPLATE_PATH
+from settings import LOG_FORMAT, RESOLVED_SCHEMA_FILE_NAME, TEMPLATE_PATH, VERSION
 
 
 # Configuration
@@ -145,6 +145,11 @@ def replace_key_in_json(file_path, target_key, new_value):
 if __name__ == "__main__":
     logger.info("Generation started.")
     main()
+    replace_key_in_json(
+        TEMPLATE_PATH,
+        "@context",
+        f"https://openenergyplatform.org/api/v0/oemetadata/context/{VERSION}/"
+    )
     replace_key_in_json(TEMPLATE_PATH, "boundingBox", [0, 0, 0, 0])
     replace_key_in_json(TEMPLATE_PATH, "metadataVersion", "OEMetadata-2.1.0")
     replace_key_in_json(

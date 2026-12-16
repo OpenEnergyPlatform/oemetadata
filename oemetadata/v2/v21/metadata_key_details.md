@@ -63,7 +63,7 @@ If a value is not yet available, use: `ToDo`.
 |--------------------|---------------------------------------------------------------------------------------------------------------------------|
 | **Key**            | @context                                                                                                                  |
 | **Description**    | Explanation of metadata keys in ontology terms.                                                                           |
-| **Example**        | [context.json](https://raw.githubusercontent.com/OpenEnergyPlatform/oemetadata/production/oemetadata/latest/context.json) |
+| **Example**        | [context.json](https://openenergyplatform.org/api/v0/oemetadata/context/v21/)                                             |
 | **Ontology Term**  |                                                                                                                           |
 | **Badge**          | Platinum                                                                                                                  |
 | **Card.**          | [0..1]                                                                                                                    |
