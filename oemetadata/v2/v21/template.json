@@ -216,7 +216,10 @@
             "description": "",
             "type": "",
             "nullable": false,
-            "unit": "",
+            "unit": {
+              "iri": "",
+              "name": ""
+            },
             "isAbout": [
               {
                 "name": "",

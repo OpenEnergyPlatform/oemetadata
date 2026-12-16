@@ -590,7 +590,13 @@
                 "nullable": null,
                 "unit": {
                   "@id": "oeo:OEO_00040010",
-                  "@type": "xsd:string"
+                  "@context": {
+                    "iri": "@id",
+                    "name": {
+                      "@id": "rdfs:label",
+                      "@type": "xsd:string"
+                    }
+                  }
                 },
                 "isAbout": {
                   "@reverse": "rdf:subject",
@@ -1040,7 +1046,10 @@
             "description": "Bruttoleistung",
             "type": "number",
             "nullable": true,
-            "unit": "MW",
+            "unit": {
+              "name": "MW",
+              "iri": "http://qudt.org/vocab/unit/MegaW"
+            },
             "isAbout": [
               {
                 "name": "nameplate capacity",
