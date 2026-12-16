@@ -29,12 +29,16 @@
     "homepage": "",
     "documentation": "",
     "sourceCode": "",
-    "publisher": "",
-    "publisherLogo": "",
+    "publicationYear": "",
     "contact": "",
     "fundingAgency": "",
     "fundingAgencyLogo": "",
     "grantNo": ""
+  },
+  "publisher": {
+    "publisherName": "",
+    "iri": "",
+    "publisherLogo": ""
   },
   "contributors": [
     {

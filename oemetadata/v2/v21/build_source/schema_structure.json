@@ -16,6 +16,9 @@
     "projectContext": {
       "$ref": "projectcontext.json#"
     },
+    "publisher": {
+      "$ref": "publisher.json#"
+    },
     "provenance": {
       "$ref": "provenance.json#"
     },

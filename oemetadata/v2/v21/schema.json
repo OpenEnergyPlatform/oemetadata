@@ -281,30 +281,17 @@
           "badge": "Gold",
           "title": "Source Code"
         },
-        "publisher": {
-          "description": "The publishing agency of the data. This can be the OEP.",
+        "publicationYear": {
+          "description": "The year the dataset was published",
           "type": [
             "string",
             "null"
           ],
           "examples": [
-            "Open Energy Platform (OEP)"
-          ],
-          "badge": "Bronze",
-          "title": "Publisher"
-        },
-        "publisherLogo": {
-          "description": "A URL to the logo of the publishing agency of data.",
-          "type": [
-            "string",
-            "null"
-          ],
-          "examples": [
-            "https://github.com/OpenEnergyPlatform/organisation/blob/production/logo/OpenEnergyFamily_Logo_OpenEnergyPlatform.svg"
+            "2026"
           ],
           "badge": "Gold",
-          "title": "Publisher Logo",
-          "format": "uri"
+          "title": "Publication Year"
         },
         "contact": {
           "description": "A reference to the creator or maintainer of the data set. This can be an email address or a GitHub handle.",
@@ -359,6 +346,48 @@
       },
       "badge": "Gold",
       "title": "Context"
+    },
+    "publisher": {
+      "type": "object",
+      "properties": {
+        "publisherName": {
+          "description": "The publishing agency of the data. This can be the OEP.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "examples": [
+            "Open Energy Platform (OEP)"
+          ],
+          "badge": "Bronze",
+          "title": "Publisher Name"
+        },
+        "iri": {
+          "description": "The identifier IRI of the publisher (e.g. ROR, Website URL).",
+          "type": [
+            "string",
+            "null"
+          ],
+          "examples": [
+            "https://openenergyplatform.org"
+          ],
+          "badge": "Bronze",
+          "title": "Publisher Identifier"
+        },
+        "publisherLogo": {
+          "description": "A URL to the logo of the publishing agency of data.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "examples": [
+            "https://github.com/OpenEnergyPlatform/organisation/blob/production/logo/OpenEnergyFamily_Logo_OpenEnergyPlatform.svg"
+          ],
+          "badge": "Gold",
+          "title": "Publisher Logo",
+          "format": "uri"
+        }
+      }
     },
     "contributors": {
       "description": "An array of objects of contributors and contributions to the data or metadata.",

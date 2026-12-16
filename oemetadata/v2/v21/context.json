@@ -103,13 +103,9 @@
           "@id": "sc:codeRepository",
           "@type": "@id"
         },
-        "publisher": {
-          "@id": "dct:publisher",
-          "@type": "xsd:string"
-        },
-        "publisherLogo": {
-          "@id": "foaf:logo",
-          "@type": "@id"
+        "publicationYear": {
+          "@id": "dct:issued",
+          "@type": "xsd:gYear"
         },
         "contact": {
           "@id": "sc:email",
@@ -126,6 +122,20 @@
         "grantNo": {
           "@id": "sc:funding",
           "@type": "xsd:string"
+        }
+      }
+    },
+    "publisher": {
+      "@id": "dct:publisher",
+      "@context": {
+        "iri": "@id",
+        "publisherName": {
+          "@id": "rdfs:label",
+          "@type": "xsd:string"
+        },
+        "publisherLogo": {
+          "@id": "foaf:logo",
+          "@type": "@id"
         }
       }
     },

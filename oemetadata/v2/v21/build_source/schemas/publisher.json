@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/OpenEnergyPlatform/oemetadata/production/oemetadata/v2/v21/build_source/schemas/publisher.json",
+  "type": "object",
+  "properties": {
+    "publisher": {
+      "type": "object",
+      "properties": {
+        "publisherName": {
+          "description": "The publishing agency of the data. This can be the OEP.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "examples": [
+            "Open Energy Platform (OEP)"
+          ],
+          "badge": "Bronze",
+          "title": "Publisher Name"
+        },
+        "iri": {
+          "description": "The identifier IRI of the publisher (e.g. ROR, Website URL).",
+          "type": [
+            "string",
+            "null"
+          ],
+          "examples": [
+            "https://openenergyplatform.org"
+          ],
+          "badge": "Bronze",
+          "title": "Publisher Identifier"
+        },
+        "publisherLogo": {
+          "description": "A URL to the logo of the publishing agency of data.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "examples": [
+            "https://github.com/OpenEnergyPlatform/organisation/blob/production/logo/OpenEnergyFamily_Logo_OpenEnergyPlatform.svg"
+          ],
+          "badge": "Gold",
+          "title": "Publisher Logo",
+          "format": "uri"
+        }
+      }
+    }
+  }
+}

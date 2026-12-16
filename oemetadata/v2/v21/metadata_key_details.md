@@ -1,6 +1,7 @@
 <!--
 SPDX-FileCopyrightText: 2026 Ludwig Hülk <Ludee> © Reiner Lemoine Institut
 SPDX-FileCopyrightText: 2026 Jonas Huber <jh-RLI> © Reiner Lemoine Institut
+SPDX-FileCopyrightText: 2026 Philipp Schmurr <cpprentice> © Karlsruher Institut für Technologie
 
 SPDX-License-Identifier: MIT
 -->
@@ -260,25 +261,15 @@ If a value is not yet available, use: `ToDo`.
 | Badge          | Gold                                                                        |
 | Card.          | [0..1]                                                                      |
 
-### Dataset - context (publisher)
+### Dataset - context (publicationYear)
 |                |                                                         |
 |----------------|---------------------------------------------------------|
-| Key            | publisher                                               |
-| Description    | The publishing agency of the data. This can be the OEP. |
-| Example        | Open Energy Platform (OEP)                              |
-| Ontology Class | [dct:publisher](http://purl.org/dc/terms/publisher)     |
+| Key            | publicationYear                                         |
+| Description    | The year the dataset was published in.                  |
+| Example        | 2026                                                    |
+| Ontology Class | [dct:issued](http://purl.org/dc/terms/issued)           |
 | Badge          | Gold                                                    |
 | Card.          | [0..1]                                                  |
-
-### Dataset - context (publisherLogo)
-|                |                                                                                                                                                                      |
-|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Key            | publisherLogo                                                                                                                                                        |
-| Description    | A URL to the logo of the publishing agency of data.                                                                                                                  |
-| Example        | [OpenEnergyFamily_Logo_OpenEnergyPlatform.svg](https://github.com/OpenEnergyPlatform/organisation/blob/production/logo/OpenEnergyFamily_Logo_OpenEnergyPlatform.svg) |
-| Ontology Class | [foaf:logo](http://xmlns.com/foaf/0.1/logo)                                                                                                                          |
-| Badge          | Gold                                                                                                                                                                 |
-| Card.          | [0..1]                                                                                                                                                               |
 
 ### Dataset - context (contact)
 |                |                                                                                          |
@@ -319,6 +310,38 @@ If a value is not yet available, use: `ToDo`.
 | Ontology Class | [sc:Grant](http://schema.org/)                                                                                    |
 | Badge          | Gold                                                                                                              |
 | Card.          | [0..1]                                                                                                            |
+
+## Dataset - publisher
+
+### Dataset - publisher (iri)
+|                |                                                                                 |
+|----------------|---------------------------------------------------------------------------------|
+| Key            | iri                                                                             |
+| Description    | An identifier or URL of the publishing agency of the data. This can be the OEP. |
+| Example        | https://openenergyplatform.org                                                  |
+| Ontology Class | [dct:publisher](http://purl.org/dc/terms/publisher)                             |
+| Badge          | Gold                                                                            |
+| Card.          | [0..1]                                                                          |
+
+### Dataset - publisher (publisherName)
+|                |                                                                                 |
+|----------------|---------------------------------------------------------------------------------|
+| Key            | publisherName                                                                   |
+| Description    | The name of the publishing agency of the data. This can be the OEP.             |
+| Example        | Open Energy Platform (OEP)                                                      |
+| Ontology Class | [rdfs:label](https://www.w3.org/2000/01/rdf-schema#/label)                      |
+| Badge          | Gold                                                                            |
+| Card.          | [0..1]                                                                          |
+
+### Dataset - publisher (publisherLogo)
+|                |                                                                                                                                                                      |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Key            | publisherLogo                                                                                                                                                        |
+| Description    | A URL to the logo of the publishing agency of data.                                                                                                                  |
+| Example        | [OpenEnergyFamily_Logo_OpenEnergyPlatform.svg](https://github.com/OpenEnergyPlatform/organisation/blob/production/logo/OpenEnergyFamily_Logo_OpenEnergyPlatform.svg) |
+| Ontology Class | [foaf:logo](http://xmlns.com/foaf/0.1/logo)                                                                                                                          |
+| Badge          | Gold                                                                                                                                                                 |
+| Card.          | [0..1]                                                                                                                                                               |
 
 ## Dataset - Provenance Keys
 
